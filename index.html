@@ -1,0 +1,67 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Javascript</title>
+        <style>
+            body {
+                font-family: Arial, Helvetica, sans-serif;
+            }
+            .event {
+                background-color: #d77979;
+                padding: 10px;
+                margin: 10px 0;
+                border-radius: 5px;
+            }
+            .odd {
+                background-color: #7d4a4a;
+            }
+
+            NumberList {
+                list-style-type: none;
+                padding: 0;
+            }
+
+        </style>
+    </head>
+    <body>
+     
+        <h1>Javascript Events</h1>
+
+        <label for="numberInput">Insert any Positive Number:</label> 
+       <input type="number" id="numberInput" placeholder="Enter a positive number"><br>
+       <button onclick="generateList()">Generate List</button>
+       <button onclick="clearList()">Clear List</button>
+
+       <fieldset>
+        <legend>Generated List:</legend>
+        <ul id="numberList"></ul>
+        <p><b>Total:</b><span id="total"></span></p>
+        <p><b>Highest:</b><span id="highest"></span></p>
+        <p><b>Lowest:</b><span id="lowest"></span></p>
+         </fieldset>
+
+         <button onclick="clearitem()">Clear Items</button>
+         <button onclick="getTotal()">getTotal</button>
+         <button onclick="getHighest()">getHighest</button>
+         <button onclick="getLowest()">getLowest</button>
+
+                  
+         sort by:
+          <selectedcontent onchange ="sortList(this.value)">
+            <option value="asc">Ascending</option>
+            <option value="desc">Descending</option>
+          </selectedcontent>
+
+            <script src="script.js"></script>
+
+        
+
+
+       
+        
+
+        
+    </body>
+    </html>
